@@ -14,7 +14,7 @@
 
 <body class="bg-purple-200">
   <div class="bg-[url(https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)] bg-center bg-no-repeat bg-cover 
-  w-full h-150">
+  w-full h-150 overflow-x-hidden">
     <nav
       class="md:ml-15 rounded-xl md:h-20 bg-white p-4 flex md:gap-8 fixed top-4 w-screen md:flex h-20 z-2 md:w-[90%]">
 
@@ -330,7 +330,7 @@
         </div>
 
         <div class="bg-white md:ml-8 md:w-[1470px] md:h-[780px] rounded-xl">
-          <div class=" md:ml-40 mt-10">
+          <div class=" md:ml-40 p-6 mt-10">
             <div>
               <h4 class="text-red-600">LOCATION</h4>
               <h1 class="md:text-5xl text-3xl font-bold">A GYM NEVER YOU ,READY TO <br>TRANSFORM</h1>
@@ -338,16 +338,16 @@
             <div
               class="bg-[url(https://cdn.prod.website-files.com/67084d1c14d380cdbfa26f27/670d963e771f15e49ae83301_map.avif)] rounded-xl md:w-[1300px] md:h-[550px] mt-20 ">
 
-              <div class="ml-130 pt-30 grid grid-cols-1">
-                <h1 class="font-bold text-2xl pl-10">VITALGYM#1</h1>
-                <P class=" pl-10 font-bold text-zinc-500">Tellus faucibus tellus elementum nec. Nunc diam nisl bibendum
+              <div class="md:ml-130 pt-30 grid grid-cols-1">
+                <h1 class="font-bold text-2xl md:pl-10 pl-5">VITALGYM#1</h1>
+                <P class=" md:pl-10 pl-5 font-bold text-zinc-500">Tellus faucibus tellus elementum nec. Nunc diam nisl bibendum
                   <br> sit
                   mattis vel a morbi arcu.
                   Blandit.
                 </P>
-                <iframe class="pl-10 pt-10 rounded-xl"
+                <iframe class="md:pl-10 pl-2 pt-10 rounded-xl"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2784911.66282588!2d-102.88694968547277!3d44.18212726296475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x877d432d85e938a5%3A0x7f0d6293186a4b7!2sSouth%20Dakota%2C%20USA!5e1!3m2!1sen!2sin!4v1796793157025!5m2!1sen!2sin"
-                  width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                  md:width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
                   referrerpolicy="strict-origin-when-cross-origin"></iframe>
               </div>
             </div>
@@ -355,18 +355,18 @@
         </div>
 
         <div>
-          <div class="md:flex gap-155 ml-30 mt-30">
+          <div class="md:flex md:gap-155 ml-6 md:ml-30 mt-30">
             <div>
-              <h5 class="text-red-500">BLOG</h5>
-              <h1 class="text-5xl">STAY IN THE LOOP:FITNESS <br> NEWS & EVEENTS</h1>
+              <h5 class="font-bold text-red-500">BLOG</h5>
+              <h1 class="font-bold md:text-5xl text-3xl">STAY IN THE LOOP:FITNESS <br> NEWS & EVEENTS</h1>
             </div>
             <div>
               <button
-                class="bg-red-500 text-white rounded-xl p-4 text-1xl cursor-pointer transition-colors duration-300 hover:bg-red-700">MORE
+                class="bg-red-500 text-white rounded-xl mt-6 p-4 text-1xl cursor-pointer transition-colors duration-300 hover:bg-red-700">MORE
                 POSTS</button>
             </div>
           </div>
-          <div class="flex gap-10 mt-20 ml-30">
+          <div class="md:flex gap-10 mt-20 md:ml-30">
             <div class="bg-white p-2 rounded-xl">
               <img class="w-100 h-80 rounded-xl"
                 src="https://cdn.prod.website-files.com/67103a1b9a8c81d91bf8d5ee/67103ad4e170f6e2e7d4a487_blog_4.avif"
@@ -406,26 +406,27 @@
           </div>
         </div>
 
-        <div class="ml-4 mt-10 w-[1480px] bg-red-700 flex rounded-xl">
+        <div class="md:ml-4 mt-10 md:w-[1480px] bg-red-700 flex rounded-xl">
           <marquee direction="right-left" width="full" height="200" behavior="slide" class="outlined">
-            <h1 class="text-9xl text-white">BECOME A MEMBER.
-            </h1>
-            <h1 class="text-5 xl text-white">VITAL GYM</h1>
+            <marquee class="text-9xl text-white" behavior="" direction="left">BECOME A MEMBER 
+              <h1 class="md:text-5xl text-3xl text-white">VITAL GYM</h1>
+            </marquee>
+            
           </marquee>
         </div>
-        <div class="w-[1480px] h-[700px] ml-4 mt-2 rounded-xl bg-black py-12">
-          <div class="flex  ">
-            <div class="ml-40 pt-30">
+        <div class="md:w-[1480px] md:h-[700px] md:ml-4 mt-2 rounded-xl bg-black py-12">
+          <div class="md:flex  ">
+            <div class="md:ml-40 ml-10 md:pt-30">
               <div>
-                <img class="w-40 h-20"
+                <img class="md:w-40 w-80 md:h-20"
                   src="https://cdn.prod.website-files.com/67084d1c14d380cdbfa26f27/67118884ceadb21aba2f94b7_logo_footer.svg"
                   alt="">
-                <p class="text-white text-zinc-500">Nullam massa eget duis in diam. Sapien mattis <br> magnis arcu
+                <p class="mt-10 text-2xl text-white text-zinc-500">Nullam massa eget duis in diam. Sapien mattis <br> magnis arcu
                   turpis
                   id aliquet.
                 </p>
               </div>
-              <div class="flex gap-6 mt-10">
+              <div class="flex gap-6 mt-10 ">
                 <button
                   class="text-white border-1 solid-red-500 p-2 rounded-xl cursor-pointer transition-colors duration-300 hover:text-red-500">SHOW
                   ON MAP</button>
@@ -436,9 +437,9 @@
               <button
                 class=" w-55 mt-5 text-white border-1 solid-red-500 p-2 rounded-xl cursor-pointer transition-colors duration-300 hover:text-red-500">INFO@YOURSITE.COM</button>
             </div>
-            <div class="flex gap-35 pt-35 pl-30">
+            <div class="md:flex gap-35 pt-35 md:pl-30 pl-11">
               <div class="text-white">
-                <h1 class="text-2xl">BECOME A MEMBER</h1>
+                <h1 class="md:text-2xl text-4xl">BECOME A MEMBER</h1>
                 <div class="pt-5 text-zinc-500 flex flex-col">
                   <a class="transition-colors duration-300 hover:text-white" href="">SERVICE</a>
                   <a class="transition-colors duration-300 hover:text-white" href="">ABOUT</a>
@@ -447,7 +448,7 @@
                 </div>
               </div>
               <div class="text-white">
-                <h1 class="text-2xl">SOCIAL</h1>
+                <h1 class="md:text-2xl text-4xl">SOCIAL</h1>
                 <div class="pt-5 text-zinc-500 flex flex-col">
                   <a class="transition-colors duration-300 hover:text-white" href="">YOUTUBE</a>
                   <a class="transition-colors duration-300 hover:text-white" href="">FACEBOOK</a>
@@ -456,7 +457,7 @@
                 </div>
               </div>
               <div class="text-white ">
-                <h1 class="text-2xl">TEMPLATE</h1>
+                <h1 class="md:text-2xl text-4xl">TEMPLATE</h1>
                 <div class="pt-5 text-zinc-500 flex flex-col">
                   <a class="transition-colors duration-300 hover:text-white" href="">LICENSING</a>
                   <a class="transition-colors duration-300 hover:text-white" href="">STYLE GUIDE</a>
@@ -465,7 +466,7 @@
               </div>
             </div>
           </div>
-          <div class="w-290 h-[1px] mt-20 bg-white mx-auto"></div>
+          <div class="w-screen h-[1px] mt-20 bg-white mx-auto"></div>
           <div class="ml-40 mt-10 flex text-zinc-500 gap-12">
             <a class="transition-colors duration-300 hover:text-white" href="">POWER BY WEBFLOW</a>
             <a class="transition-colors duration-300 hover:text-white" href="">MADE BY MAXIM W.</a>
